@@ -18,9 +18,10 @@
 
     <test name="E2E">
         <classes>
-            <class name="test_e2e.BuyBackPackTest">
+            <class name="test_e2e.BuyTest">
                 <methods>
-                    <include name="buyBackPack3"/>
+                    <include name="buyBackPackTest"/>
+                    <include name="buyBikeLightTest"/>
                 </methods>
             </class>
         </classes>
