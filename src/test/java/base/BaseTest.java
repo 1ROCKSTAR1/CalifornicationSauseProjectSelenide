@@ -19,13 +19,14 @@ public abstract class BaseTest {
 
     @BeforeMethod(description = "Browser startUp")
     protected void beforeMethod() {
-
         Configuration.browser = "chrome";
-        Configuration.headless = false;
+        Configuration.headless = true;
         Configuration.browserSize = "1920x1080";
         Configuration.timeout = 18000;
         Configuration.screenshots = true;
         Configuration.savePageSource = false;
+
+        Configuration.reportsFolder = "target/screenshots";
 
         ChromeOptions options = new ChromeOptions();
         options.addArguments("--incognito");
@@ -33,7 +34,8 @@ public abstract class BaseTest {
 
         SelenideLogger.addListener("AllureSelenide", new AllureSelenide()
                 .screenshots(true)
-                .savePageSource(false));
+                .savePageSource(false)
+                .includeSelenideSteps(true));
 
         open(BASE_URL);
     }

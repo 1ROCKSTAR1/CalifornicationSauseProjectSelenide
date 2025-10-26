@@ -1,12 +1,11 @@
 package page;
 
-import base.BasePage;
 import com.codeborne.selenide.SelenideElement;
 import io.qameta.allure.Step;
 
 import static com.codeborne.selenide.Selenide.*;
 
-public class BuyInformationPage extends BasePage {
+public class BuyInformationPage {
 
     private SelenideElement firstNameField = $x("//input[@placeholder='First Name']");
     private SelenideElement lastNameField = $x("//input[@placeholder='Last Name']");

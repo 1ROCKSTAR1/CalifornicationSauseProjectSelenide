@@ -1,12 +1,11 @@
 package page;
 
-import base.BasePage;
 import com.codeborne.selenide.SelenideElement;
 import io.qameta.allure.Step;
 
 import static com.codeborne.selenide.Selenide.*;
 
-public class BackPackPage extends BasePage {
+public class BackPackPage {
 
     private SelenideElement addBackPackToCart = $x("//button[@data-test='add-to-cart']");
     private SelenideElement backPackCartIcon = $x("//a[@class='shopping_cart_link']");

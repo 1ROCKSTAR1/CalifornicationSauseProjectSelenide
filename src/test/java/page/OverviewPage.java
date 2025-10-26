@@ -1,13 +1,12 @@
 package page;
 
-import base.BasePage;
 import com.codeborne.selenide.SelenideElement;
 import io.qameta.allure.Step;
 
 import static com.codeborne.selenide.Condition.*;
 import static com.codeborne.selenide.Selenide.*;
 
-public class OverviewPage extends BasePage {
+public class OverviewPage {
 
     private SelenideElement checkoutTitle = $x("//span[@class='title'][contains(text(),'Checkout: Overview')]");
     private SelenideElement paymentInfo = $x("//div[contains(text(),'Payment Information')]");

@@ -1,12 +1,11 @@
 package page;
 
-import base.BasePage;
 import com.codeborne.selenide.SelenideElement;
 import io.qameta.allure.Step;
 
 import static com.codeborne.selenide.Selenide.*;
 
-public class GoodsPage extends BasePage {
+public class GoodsPage {
 
     // Элементы страницы
     private SelenideElement bikeLightItem = $x("//div[contains(@class,'inventory_item_name')][contains(text(),'Sauce Labs Bike Light')]");
