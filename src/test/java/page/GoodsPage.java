@@ -1,14 +1,12 @@
 package page;
 
-import base.BasePage;
 import com.codeborne.selenide.SelenideElement;
 import io.qameta.allure.Step;
 
 import static com.codeborne.selenide.Selenide.*;
 
-public class GoodsPage extends BasePage {
+public class GoodsPage {
 
-    // Элементы страницы
     private SelenideElement bikeLightItem = $x("//div[contains(@class,'inventory_item_name')][contains(text(),'Sauce Labs Bike Light')]");
     private SelenideElement backPackItem = $x("//div[contains(@class,'inventory_item_name')][contains(text(),'Sauce Labs Backpack')]");
     private SelenideElement boltShirtItem = $x("//div[contains(@class,'inventory_item_name')][contains(text(),'Sauce Labs Bolt T-Shirt')]");
@@ -17,7 +15,6 @@ public class GoodsPage extends BasePage {
     private SelenideElement hoodyItem = $x("//div[contains(@class,'inventory_item_name')][contains(text(),'T-Shirt (Red)')]");
     private SelenideElement afterLoginHeader = $x("//div[@class='app_logo']");
 
-    // Методы навигации
     @Step("Go to the Bikelight page")
     public BikeLightPage clickOnBikeLight() {
         bikeLightItem.click();
@@ -54,7 +51,6 @@ public class GoodsPage extends BasePage {
         return new HoodyPage();
     }
 
-    // Геттеры для текстов элементов
     public String getBikeLightItem() {
         return bikeLightItem.getText();
     }
