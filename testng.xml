@@ -13,7 +13,7 @@
                     <include name="hoodyHeaderTextTest"/>
                 </methods>
             </class>
-            <class name="test_e2e.BuyBackPackTest">
+            <class name="test_e2e.BuyTest">
                 <methods>
                     <include name="buyBackPack"/>
                 </methods>
